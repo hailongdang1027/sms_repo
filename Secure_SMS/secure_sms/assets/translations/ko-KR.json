@@ -1,0 +1,681 @@
+{
+  "common": {
+    "next": "다음",
+    "name": "홍길동",
+    "seeMore": "더보기",
+    "seeAll": "전체보기 >",
+    "seeMoreArrow": "더보기 >",
+    "follow": "팔로우",
+    "following": "팔로잉",
+    "readMore": "더보기",
+    "readLess": "덜 보기",
+    "like": "좋아요",
+    "comment": "댓글",
+    "check": "확인",
+    "mainPhoto": "대표 사진",
+    "cancel": "취소",
+    "search_by_name": "이름 혹은 닉네임을 검색해보세요",
+    "app_name": "Zero Point Trail",
+    "edit": "수정",
+    "delete": "삭제",
+    "reasonForReporting": "신고 사유",
+    "reasonHint": "신고 사유를 선택 후\n구체적인 내용을 작성해주세요",
+    "report": "신고하기",
+    "gettingStarted": "시작하기",
+    "close": "닫기",
+    "unblock": "차단해제",
+    "block": "차단하기",
+    "takePhoto": "사진 촬영",
+    "pickGallery": "갤러리에서 선택",
+    "hour": "시간",
+    "min": "분",
+    "time_detail": "{hours}시간 {mins}분",
+    "noData": "No data.",
+    "format_date": "yy년 M월 d일",
+    "km": "{}km",
+    "timeEst": "약 {}시간 {}분",
+    "timeEstNoMin": "약 {}시간",
+    "cutOffTime": "제한시간 : 출발 후 {}시간 {}분",
+    "cutOffTimeNoMin": "제한시간 : 출발 후 {}시간",
+    "won": "{}원",
+    "fullDateFormat": "yyyy'년' MM'월' dd'일' a hh:mm",
+    "blocked_successfully": "차단이 완료되었습니다",
+    "logout_error": "문제가 발생했습니다. 다시 시도해주세요.",
+    "deactive_success": "Deactive success",
+    "update_success": "완료되었습니다",
+    "newVersionAvailable": "새로운 버전이 출시되었습니다! 최신 기능과 개선 사항을 확인하려면 지금 업데이트하세요.",
+    "newVersionRequired": "새로운 버전이 출시되었습니다. 계속 앱을 사용하려면 반드시 업데이트해야 합니다. 최신 기능과 개선 사항을 이용하려면 지금 업데이트하세요.",
+    "newUpdates": "새로운 업데이트",
+    "later": "나중에",
+    "install": "설치"
+  },
+  "bottomBar": {
+    "home": "홈",
+    "club": "클럽",
+    "feed": "피드",
+    "ranking": "랭킹",
+    "profile": "마이페이지"
+  },
+  "splash": {
+    "title": "평범한 사람들의 대단한 도전"
+  },
+  "signup": {
+    "start_with_kakao": "카카오로 시작하기",
+    "start_with_naver": "네이버로 시작하기",
+    "start_with_google": "구글로 시작하기",
+    "start_with_apple": "Apple로 시작하기",
+    "migrateDesc": "해당 메일로 ZPT 챌린지 프로그램에 \n참여한 이력이 있습니다.",
+    "linkExistingRecords": "기존 기록을 연동합니다."
+  },
+  "profile_setting": {
+    "setup_profile": "프로필을 설정해주세요",
+    "enter_nick_name": "닉네임을 입력해주세요",
+    "registerInfo": "완주자 정보 등록",
+    "registerInfoDesc": "등록하신 정보로 완주 인증서가 발급됩니다. 발급된 인증서는 수정이 불가능하며, 신분증(여권 등)에 사용되는 국문 성함 / 영문 성함을 정확하게 입력하지 않을 시 완주 인증이 진행되지 않을 수 있습니다.",
+    "yourAge": "랭킹 산출을 위해 연령대를 알려주세요",
+    "stepDesc": "해당 정보는 랭킹 산출 및 인증서 제작에 사용됩니다.\n미입력 시, 랭킹 산출 및 인증서 제작이 제외됩니다.",
+    "gender": "성별",
+    "male": "남자",
+    "female": "여자",
+    "age": "연령",
+    "year_age": "대",
+    "select_country": "프로필에 표시할 국가를 선택하세요",
+    "select_your_country": "국가 선택",
+    "country": "국가",
+    "describe_me": "나를 표현하는 키워드를",
+    "pls_select": "선택해주세요!",
+    "change_later": "선택 후 마이페이지에서 변경이 가능합니다",
+    "stepWeightAndHeight": "소모 칼로리 계산을 위해 키와 몸무게를\n입력해 주세요",
+    "altitude_conqueror": "#고도정복자",
+    "honsanmania": "#혼산매니아",
+    "city_escaper": "#도시탈출러",
+    "steel_physique": "#강철체력",
+    "short_distance_preference": "#단거리선호",
+    "hiking_together": "#다같이산행",
+    "food_explorer": "#맛집탐험가",
+    "sunset_sunrise_hunting": "#일몰일출사냥",
+    "conquering_the_top": "#꼭대기정복",
+    "beginner_hiking": "#초보산행",
+    "intermediate_hiking": "#중급산행",
+    "mountain_climbing_master": "#산행마스터",
+    "rough_challenger": "#거친도전가",
+    "life_is_a_walk": "#인생은 산책",
+    "skip": "건너뛰기",
+    "nickNameInValid": "이미 사용 중인 닉네임입니다. 다른 닉네임을 입력해 주세요!",
+    "weight": "키",
+    "height": "몸무게",
+    "notice": "공지",
+    "agree_policy": "안내사항을 모두 확인했으며, 안내사항 및 아래 내용에 모두 동의합니다.",
+    "privacy_policy": "(필수) 개인정보 처리방침",
+    "term_of_use": "(필수) 이용 약관"
+  },
+  "home": {
+    "great_mountains_challenge": "ZPT 대한민국 3대 명산 챌린지",
+    "get_involved": "참여하기",
+    "3_crowner": "ZPT 3PEAKS CROWNER",
+    "virtual_schedule": "비대면・자유일정",
+    "peak_5": "서울 PEAK 5",
+    "won": "원",
+    "multi_course": "멀티코스",
+    "way_course": "단일코스",
+    "longway_course": "장거리코스",
+    "running_track_course": "트랙코스",
+    "seoul_mountains": "서울5대명산",
+    "view_full": "프로그램 전체보기",
+    "in_person_schedule": "대면・일정선택"
+  },
+  "selectPackage": {
+    "title": "패키지 선택",
+    "fullPackage": "풀 패키지",
+    "lightPackage": "라이트 패키지",
+    "packageContents": "패키지 구성품"
+  },
+  "program": {
+    "full_program": "전체 프로그램",
+    "premium": "프리미엄",
+    "daily": "데일리",
+    "by_distance": "거리순",
+    "latest": "최신순",
+    "popularity": "인기순",
+    "course_length": "코스 길이순",
+    "distance": "거리순",
+    "time": "{}회"
+  },
+  "program_detail": {
+    "introduction": "소개",
+    "list_finishers": "완주자 리스트",
+    "ranking": "랭킹",
+    "single_course": "단일 코스",
+    "package_included": "패키지 포함",
+    "badges_available": "획득 가능 배지",
+    "more_information": "상세 정보",
+    "more_product_info": "상품정보 더 보기",
+    "note": "유의사항",
+    "refund_policy": "환불정책",
+    "get_involved": "참여하기",
+    "purchased": "구매 완료d",
+    "joined": "참여 완료",
+    "cumulative_distance": "누적 거리",
+    "complete_record": "완주 기록",
+    "max_time_to_complete": "미션 제한 시간 : 출발 {maxTime}시간내 완주",
+    "program_distance_and_time": "{distance}km  약 {time} 예상",
+    "sellerInformation": "판매자 정보",
+    "participationCompleted": "참여 완료",
+    "applyForReboot": "리부트 신청",
+    "sellerInfos": {
+      "0": {
+        "title": "상호명",
+        "content": "(주)제로포인트트레일 "
+      },
+      "1": {
+        "title": "대표명",
+        "content": "유아람"
+      },
+      "2": {
+        "title": "유선번호",
+        "content": "064-702-1947"
+      },
+      "3": {
+        "title": "사업자등록번호",
+        "content": "154-86-01412"
+      },
+      "4": {
+        "title": "통신판매사업신고",
+        "content": "제2019-제주건입-0027호"
+      },
+      "5": {
+        "title": "사업장 주소",
+        "content": "제주특별자치도 제주시 산지로 25 (건입동 1136) 2층  우) 63278"
+      }
+    }
+  },
+  "purchase": {
+    "options": "옵션",
+    "select_date": "날짜 선택",
+    "check": "확인",
+    "optional": "선택가능",
+    "no_selection": "선택불가",
+    "selection_complete": "선택 완료",
+    "purchase_the_program": "프로그램 구매",
+    "purchase_program": "구매 프로그램",
+    "option_information": "옵션 정보",
+    "package": "패키지 (실물상품 배송)",
+    "order_information": "주문자 정보",
+    "order_informationDesc": "프로그램 완주 시 발급되는 인증서에 사용되는 정보입니다. 정확히 입력해 주세요",
+    "shipping_infoDesc": "실물 패키지 상품 및 실물 인증서를 수령하실 배송지 정보를 입력해 주세요.",
+    "name": "국문 성함",
+    "fullNameEn": "영문 성함",
+    "birthday": "생년월일",
+    "birthdayHint": "연도. 월. 일",
+    "contact": "연락처",
+    "email": "이메일",
+    "address": "주소지",
+    "find_address": "주소찾기",
+    "enter_phone_number": "휴대폰 번호를 입력해주세요.",
+    "enter_email": "이메일 주소를 입력해주세요.",
+    "enter_address": "주소찾기를 통해 주소지를 입력해주세요.",
+    "enter_detail_address": "상세주소를 입력해주세요.",
+    "notification": "안내사항",
+    "agree_policy": "안내사항을 모두 확인했으며, 안내사항 및 아래 내용에 모두 동의합니다.",
+    "use_personal_information": "(필수) 개인정보 수집/이용 동의",
+    "use_info_for_3_parties": "(필수) 개인정보 제 3자 제공 동의",
+    "look": "보기",
+    "policy_des": "본 프로그램은 챌린지 패키지가 발송되는 프로그램으로 신청 후 환불이 불가합니다.  결제 후 [마이페이지] - [마이챌린지]에서 프로그램 오픈이 가능합니다. 언제든지 자신의 일정에 맞춰 챌린지를 시작할 수 있습니다.",
+    "shipping_info": "배송지 정보",
+    "make_payment": "결제하기",
+    "join": "참여하기",
+    "confirmCancel": "결제 취소",
+    "confirmCancelMessage": "결제가 완료되지 않았습니다. 이전으로 돌아가시겠습니까?",
+    "paymentMethod": "결제 방법",
+    "paymentMethods": {
+      "BANK": "은행 계좌",
+      "CARD": "카드"
+    }
+  },
+  "peaks_crowner": {
+    "3Peaks_crowner": "3Peaks Crowner"
+  },
+  "banner_detail": {
+    "inventory": "목록"
+  },
+  "banner_list": {
+    "event": "이벤트"
+  },
+  "club": {
+    "myClub": "내 클럽",
+    "addClub": "+ 만들기",
+    "noClub": "가입한 클럽이 없습니다.\n클럽에 가입하거나, 직접 만들어보세요!",
+    "popularClubs": "지금 인기있는 클럽 \uD83D\uDD25",
+    "latestClubNews": "최근 클럽 소식 \uD83D\uDC40",
+    "moreClubNews": "클럽 소식 더보기",
+    "clubPresident": "클럽장",
+    "types": {
+      "1": "공개",
+      "2": "비공개"
+    },
+    "typesDesc": {
+      "1": "자유가입",
+      "2": "승인제"
+    },
+    "createNoticeSuccess": "클럽 공지가 작성되었습니다",
+    "createFeedSuccess": "피드가 작성되었습니다"
+  },
+  "clubDetails": {
+    "introduction": "클럽 소개",
+    "membersList": "함께하는 멤버",
+    "privateMsg": "클럽 멤버만 확인할 수 있어요",
+    "clubNotice": "클럽 공지",
+    "clubFeed": "클럽 피드",
+    "applyForMembership": "가입 신청",
+    "applied": "가입 신청 완료",
+    "privateFeedsMsg": "클럽 멤버에게만 공개된 피드입니다\n클럽에 가입하고 다양한 소식을 확인하세요!"
+  },
+  "payment_channel": {
+    "payment_method": "결제 방법",
+    "card_type": "신용 • 체크카드",
+    "quick_account_transfer": "퀵계좌이체",
+    "credit_card_info": "신용카드 무이자 할부 안내",
+    "payment_policy": "[필수] 결제 서비스 이용 약관, 개인정보 처리 동의",
+    "accumulated_benefits": "적립 혜택",
+    "see_more": "더보기",
+    "payment_completed": "결제 완료",
+    "check_payment": "마이페이지에서 확인하기",
+    "payment_completed_text": "결제가 완료되었습니다!",
+    "start_your_hold_step": "당신의 온전한 한 걸음을\n시작해보세요"
+  },
+  "clubFeed": {
+    "title": "클럽 피드",
+    "reportFeed": "신고하기",
+    "blockFeed": "차단하기",
+    "writing": "글쓰기",
+    "blockTitle": "차단하기",
+    "blockContent": "차단 시 해당 유저의 피드가 보이지 않고,\n1:1 메시지가 불가능 합니다.\n\n해당 멤버를 차단하시겠습니까?",
+    "block": "차단하기"
+  },
+  "clubJoinRequest": {
+    "title": "클럽 가입 전, 꼭 확인해주세요",
+    "apply": "가입 신청하기",
+    "joinedTitle": "클럽에 가입했어요!",
+    "joinedMessage": "새로운 클럽에서 더욱 더 즐거운\\n산행을 즐겨보세요!",
+    "joinedPrivateTitle": "가입 신청을 완료했어요!",
+    "joinedPrivateMessage": "클럽장의 승인후 가입 신청이 완료됩니다.\n잠시만 기다려주세요.",
+    "list": {
+      "0": {
+        "title": "\uD83D\uDC99 서로 배려해요",
+        "desc": "모든 멤버가 즐겁게 활동할 수 있도록 배려하며, 피해를 주는 행동은 삼가합니다."
+      },
+      "1": {
+        "title": "⛰ 안전이 최우선",
+        "desc": "산행 중에는 안전 수칙을 준수하며, 위험한 행동을 피합니다."
+      }
+    }
+  },
+  "clubMembers": {
+    "title": "함께하는 멤버",
+    "dropoutUserSuccess": "멤버 강퇴가 완료되었습니다",
+    "transferOwnerSuccess": "클럽장 권한 양도가 완료되었습니다",
+    "approveSuccess": "가입 승인을 완료했습니다!",
+    "rejectSuccess": "가입 신청을 거절했습니다",
+    "confirmApproveTitle": "가입 승인",
+    "confirmApproveMsg": "이 멤버의 클럽 가입 신청을 승인하시겠습니까?",
+    "confirmRejectTitle": "가입 거절",
+    "confirmRejectMsg": "이 멤버의 클럽 가입 신청을 거절하시겠습니까?"
+  },
+  "clubNotices": {
+    "title": "클럽 공지",
+    "deleteConfirm": "공지 삭제",
+    "deleteConfirmMessage": "공지를 삭제하시겠어요?"
+  },
+  "clubSettings": {
+    "title": "클럽 설정",
+    "leave": "탈퇴하기",
+    "leaveConfirmMessage": "더 이상 클럽 활동에 참여할 수 없으며,\n작성한 피드 및 댓글은 그대로 남아있게 됩니다.",
+    "leaveConfirmTitle": "클럽을 정말 탈퇴하시겠어요?",
+    "leaveConfirm": "겁없는 사람들",
+    "withdrawalHasBeenCompleted": "클럽 탈퇴가 완료되었습니다",
+    "deleteClubSuccess": "클럽 삭제가 완료되었습니다.",
+    "clubInformation": "클럽 정보",
+    "clubManagement": "클럽 관리",
+    "deleteConfirm": "정말 클럽을 삭제하시겠어요?",
+    "deleteConfirmMessage": "클럽을 삭제하면 복구가 불가능합니다. 유의사항을 반드시 확인해주세요.",
+    "options": {
+      "leave": "클럽 탈퇴",
+      "memberManage": "클럽 멤버 관리",
+      "edit": "클럽 수정하기",
+      "delete": "클럽 삭제"
+    }
+  },
+  "clubCreate": {
+    "title": "클럽 생성",
+    "steps": {
+      "1": "주로 활동하는 지역이\n어디인가요?",
+      "2": "클럽을 소개해주세요",
+      "3": "최대 인원수를 설정해주세요",
+      "4": "클럽 공개 여부를 선택해 주세요"
+    },
+    "searchCity": "시/도, 시/군/구로 검색해보세요",
+    "searchResults": "검색 결과",
+    "representativeImage": "대표 이미지",
+    "clubNameHint": "클럽 이름을 입력하세요",
+    "clubIntroHint": "클럽 소개글을 작성하세요 (0/100)",
+    "selectClubPreference": "클럽 성향 선택",
+    "selectClubPreferenceDesc": "클럽의 성향을 나타내는 대표 키워드를 선택해주세요.\n최대 2개까지 선택할 수 있어요",
+    "numberOfPeople": "인원수 (클럽장 포함)",
+    "createSuccess": "클럽이 생성되었습니다",
+    "editSuccess": "수정되었습니다",
+    "numberOptions": {
+      "0": "20명",
+      "1": "30명",
+      "2": "50명",
+      "3": "80명",
+      "4": "100명",
+      "5": "200명",
+      "6": "제한 없음",
+      "7": "직접 입력",
+      "directInputHint": "인원수를 입력하세요"
+    },
+    "privacy": {
+      "public": {
+        "title": "공개 클럽",
+        "desc": "모든 유저가 클럽 공지, 피드를 볼 수 있어요\n가입 신청 시 즉시 가입이 완료 되어요"
+      },
+      "private": {
+        "title": "비공개 클럽",
+        "desc": "클럽원만 클럽 공지, 피드를 볼 수 있어요\n가입 신청 시 클럽장의 승인이 필요해요"
+      }
+    },
+    "createAClub": "클럽 만들기"
+  },
+  "clubList": {
+    "title": "전체 클럽"
+  },
+  "clubSearch": {
+    "placeholder": "클럽 이름을 검색해보세요",
+    "recentSearches": "최근 검색",
+    "searchResults": "검색 결과"
+  },
+  "clubManageMember": {
+    "title": "클럽 멤버 관리",
+    "joinMember": "가입 멤버",
+    "applicationList": "신청 목록",
+    "resign": "강퇴",
+    "transferAuthority": "클럽장 권한 양도",
+    "kickOutTitle": "강퇴하기",
+    "kickOutMessage": "강퇴 시 해당 멤버의 피드 및 댓글은 유지되며,\n재가입이 불가능합니다.\n\n해당 멤버를 강퇴하시겠습니까?",
+    "transferTitle": "클럽장 권한 양도",
+    "transferMessage": "해당 멤버가 클럽장으로 변경되며,\n나의 등급은 일반 멤버로 변경됩니다.\n\n클럽장 권한을 양도하시겠습니까?",
+    "toWithdraw": "강퇴하기",
+    "transferOfRights": "권한 양도",
+    "disapproval": "비승인",
+    "approval": "승인"
+  },
+  "writeFeed": {
+    "title": "피드 작성",
+    "writeInputHint": "자유로운 기록을 남겨주세요!",
+    "write": "작성하기",
+    "enter_reply": "답글을 남겨주세요 ...",
+    "edit_comment": "댓글을 수정해주세요",
+    "create_feed_success": "피드 작성이 완료되었습니다",
+    "report_success": "신고가 완료되었습니다.",
+    "report_error": "문제가 발생했습니다. 다시 시도해주세요.",
+    "addHashtag": "# 해시태그 추가하기",
+    "selectAHashtagToAdd": "추가할 해시태그를 선택하세요"
+  },
+  "feedSearch": {
+    "placeholder": "검색어를 입력해 주세요",
+    "recentSearches": "최근 검색",
+    "noRecent": "최근 검색한 내용이 없습니다.",
+    "searchResults": "검색 결과",
+    "tabs": {
+      "1": "해시태그",
+      "2": "콘텐츠",
+      "3": "유저"
+    }
+  },
+  "ranking": {
+    "challenger_of_the_month": "이 달의 챌린저 \uD83C\uDFC6",
+    "checkout_ranking_by_category": "부문별 순위를 확인해보세요!",
+    "distance": "누적거리순",
+    "elevation": "누적고도순"
+  },
+  "feedLiked": {
+    "title": "좋아요"
+  },
+  "feedComment": {
+    "title": "댓글",
+    "leaveAComment": "댓글 달기",
+    "send": "등록",
+    "noComment": "첫 댓글을 남겨주세요",
+    "reply": "답글 달기"
+  },
+  "writeNotice": {
+    "title": "공지 작성",
+    "writeInputHint": "클럽 멤버들에게 공지할 내용을 작성해주세요",
+    "writeTitleHint": "제목을 입력하세요",
+    "createANotice": "공지 작성",
+    "write": "작성하기"
+  },
+  "myPage": {
+    "profile": "프로필",
+    "myChallenge": "마이챌린지",
+    "feed": "피드",
+    "follower": "팔로워",
+    "following": "팔로잉",
+    "join_club": "가입 클럽",
+    "club_president": "클럽장",
+    "ZPT_badge": "ZPT배지",
+    "view_all": "전체 보기 >",
+    "my_feed": "나의 피드",
+    "writing": "글쓰기",
+    "follow": "팔로우",
+    "create_certificate_photo": "완주 인증샷 만들기",
+    "add_photo": "완주자 리스트에 내 사진 등록",
+    "add_photo_confirm": "완주자 리스트에 내 사진 등록",
+    "message": "메시지",
+    "completedBadge": "{} 도전을 성공적으로 완료했어요!"
+  },
+  "profile": {
+    "edit_profile": "프로필 편집",
+    "nickname": "닉네임",
+    "introduction": "소개글",
+    "my_keywords": "나의 키워드",
+    "save": "저장하기",
+    "update_success": "완료되었습니다",
+    "follow_success": "팔로우 완료",
+    "profileUrl": "링크",
+    "profileUrlHint": "링크 추가"
+  },
+  "my_feed": {
+    "edit": "수정하기",
+    "delete": "삭제하기",
+    "cancel": "취소",
+    "deleteConfirm": "삭제하기",
+    "deleteConfirmMessage": "피드를 삭제하시겠습니까?"
+  },
+  "myChallenge": {
+    "finishingRecord": "완주 기록",
+    "completed": "완주 완료",
+    "scheduleType": {
+      "1": "대면 ・ 일정선택",
+      "2": "비대면 ・ 자유일정"
+    },
+    "status": {
+      "0": "시작 전",
+      "1": "도전완료",
+      "2": "도전 중",
+      "4": "도전 중",
+      "3": "실패",
+      "5": "재도전",
+      "rebootApplicationAvailable": "리부트 신청가능"
+    },
+    "type": {
+      "1": "단일코스",
+      "2": "멀티코스",
+      "3": "장거리코스",
+      "4": "트랙코스"
+    }
+  },
+  "challengeTracking": {
+    "challengeFailedTitle": "실격처리",
+    "challengeFailedDesc": "참가자님은 아래 사유로 \n챌린지 실격 처리 되었습니다.\n\n{}",
+    "startTheChallenge": "도전 시작",
+    "travelTime": "이동 시간",
+    "distanceTraveled": "이동 거리 km",
+    "cumulativeAltitude": "누적 고도 m",
+    "speed": "속도 km/h",
+    "face": "페이스 /km",
+    "untilCompletion": "완주까지",
+    "missionTimeLimit": "미션 제한 시간",
+    "verifyCompletion": "완주 인증하기",
+    "completeTitle": "지금 도전을 종료하면\n기록이 모두 초기화 되어요!",
+    "completeMsg": "<center>도전을 종료하고 \n처음부터 다시 시작하시겠어요?</center>",
+    "continue": "계속하기",
+    "saveAndStop": "임시저장 후 종료",
+    "completeLongDistanceTitle": "도전을 중단하시겠어요?",
+    "completeLongDistanceMsg": "<center>지금 도전을 종료하면, 이전 체크 포인트 <b>{last_point}</b> 지점까지의 기록만 저장됩니다. 다시 시작 시, <b>{last_point}</b>에서 재출발 하셔야 됩니다.  이전 지점까지의 경로를 임시 저장하고 도전을 중단하시겠어요?</center>",
+    "challengeEnds": "도전 종료",
+    "averageSpeed": "평균 속도",
+    "totalDistanceTraveled": "총 이동 거리",
+    "caloriesBurned": "소모 칼로리",
+    "averagePace": "평균 페이스",
+    "highestAltitude": "최고 고도",
+    "lowestAltitude": "최저 고도",
+    "completedPoint": "{} 인증 완료",
+    "arrivedPointToast": "{} 지점에 도착했어요!",
+    "challengeTimeout": "제한시간 종료",
+    "challengeTimeoutDesc": "아쉽지만 제한시간을 초과하여 이번 도전에 실패했습니다. 다음 도전에서는 더 멋진 결과를 기대할게요!",
+    "failedReasons": {
+      "minimum_distance_not_met": "최소 거리 미달",
+      "minimum_distance_not_metDesc": "최소 이동 거리를 충족하지 않아 이번 도전은 아쉽게도 실패하셨습니다. 다음 도전에서 꼭 완주를 이뤄보세요!",
+      "over_speed_limit": "동력 이동 감지",
+      "over_speed_limitDesc": "동력 이동이 감지되어 이번 도전은 실격 처리 되었습니다. 다음에 다시 재도전해 주세요."
+    },
+    "notifications": {
+      "complete": {
+        "title": "완주 인증",
+        "message": "축하합니다! 도전을 완료했어요.\n완주 인증을 진행해 주세요!"
+      },
+      "outOfRoute": {
+        "title": "경로 이탈",
+        "message": "코스 경로를 벗어났어요!\n지정된 코스로 돌아가세요."
+      },
+      "startSuccess": {
+        "title": "도전 시작",
+        "message": "당신의 온전한 한 걸음\n시작을 응원합니다!\n안전한 도전을 위해 주의하세요."
+      },
+      "startFailed": {
+        "title": "출발지 안내"
+      },
+      "meetPoint": {
+        "title": "중간 인증"
+      },
+      "meetPOI": {
+        "title": "관심 지점",
+        "message": "근처에 관심있게 둘러볼만한\n장소가 있어요!"
+      }
+    }
+  },
+  "challengeCertificate": {
+    "title": "완주 기록",
+    "altitude": "고도",
+    "createShot": "완주 인증샷 만들기",
+    "registerYourPhoto": "완주자 리스트에 내 사진 등록",
+    "registeredPhoto": "완주자 리스트 등록 완료",
+    "registerPhotoTitle": "완주자 리스트에 내 사진 등록",
+    "registerPhotoMsg": "{}\n완주자 리스트에 내 사진을 \n전체공개로 등록하시겠어요?",
+    "completedName": "{} 완주",
+    "totalTimes": "{}회",
+    "saveImageSuccess": "사진을 저장했습니다"
+  },
+  "setting": {
+    "setting": "설정",
+    "languages": {
+      "korean": "한국어",
+      "english": "English"
+    },
+    "language": "언어",
+    "connect_device": "디바이스 연결",
+    "suggest_course": "코스 제안하기",
+    "notification_setting": "알림 설정",
+    "guide": "안내",
+    "announcement": "공지사항",
+    "event": "이벤트",
+    "inquiry": "1:1 문의하기",
+    "account": "계정",
+    "account_information": "계정 정보",
+    "block_management": "차단멤버 관리",
+    "logout": "로그아웃",
+    "cancel_membership": "회원탈퇴",
+    "app_version": "앱 버전 정보",
+    "term_of_use": "이용 약관",
+    "privacy_policy": "개인정보 처리방침",
+    "location_term_service": "위치기반 서비스 이용약관",
+    "make_a_suggestion": "제안하기",
+    "title": "제목",
+    "upload_gpx": "GPX 파일을 업로드 하세요",
+    "enter_description": "코스에 대한 설명을 입력해주세요",
+    "important_notice": "중요 알림",
+    "guidance_notifications": "트래킹 시 안내 알림",
+    "general_notice": "일반 알림",
+    "notifications_for_app_activities": "커뮤니티, 클럽, 배지 획득 등 앱 활동 안내 알림",
+    "consent_to_receive": "마케팅 정보 수신 및 활용 동의",
+    "receive_information": "이벤트 및 혜택에 대한 정보 수신",
+    "title_is_entered": "공지사항 제목이 들어갑니다",
+    "enter_event_title": "이벤트 제목이 들어갑니다",
+    "any_questions": "궁금한 점이나 문의사항이\n있으신가요?",
+    "anyQuestionDesc": "고객 센터는 카카오 공식 채널로 운영하고 있습니다.\n불편한 점이나 문의사항을 남겨주세요.\n확인 후 빠르게 답변 드리도록 하겠습니다.",
+    "contact_via_kakao": "카카오톡으로 문의하기",
+    "login_type": "로그인 유형",
+    "email_address": "이메일 주소",
+    "phone_number": "휴대폰 번호",
+    "no_blocked_member": "차단하고 있는 멤버가 없습니다",
+    "want_to_logout": "로그아웃 하시겠어요?",
+    "wanna_leaving_us": "저희와 이별 하신다니\n매우 아쉬워요",
+    "make_sure_right": "탈퇴 전 아래 내용을 반드시 확인해주세요.",
+    "agree_contents": "모든 내용을 숙지하였으며, 이에 동의합니다 ",
+    "reason_leaving": "탈퇴 이유를 알려주세요",
+    "select_reason": "탈퇴 사유 선택",
+    "comment_to_help": "더 나은 ZPT가 되기 위해\n의견을 남겨주세요",
+    "select": "선택",
+    "develop_based_on_comments": "남겨주신 내용을 바탕으로 더욱 발전하는 제로포인트트레일이 되겠습니다.",
+    "completed": "탈퇴 완료",
+    "term_of_service": "서비스 이용약관",
+    "block_des": "차단 시 서로의 피드, 댓글이 노출되지 않으며 1:1 대화가 불가능합니다. 상대방에게 차단했다는 정보를 알리지 않습니다.",
+    "suggest_course_success": "코스 제안이 완료되었습니다"
+  },
+  "missionSelection": {
+    "title": "미션 옵션 선택",
+    "missionInformation": "미션 정보",
+    "missionIndex": "미션 {}",
+    "missionComplete": "미션 완료",
+    "confirmMission": "코스 선택 후 변경이 불가능해요\n{}로 도전하시겠어요?"
+  },
+  "notifications": {
+    "title": "알림",
+    "community": "커뮤니티",
+    "notice": "공지사항",
+    "news": "이벤트",
+    "tracking": "트래킹"
+  },
+  "chat": {
+    "title": "채팅",
+    "sendMessage": "메시지 보내기",
+    "block": "차단하기",
+    "report": "신고하기",
+    "leaveChatRoom": "채팅방 나가기",
+    "confirmLeave": "채팅방 나가기",
+    "confirmLeaveMsg": "대화 내용은 모두 삭제되며,\n채팅 목록에서 사라지게 됩니다.\n\n채팅방을 나가시겠어요?"
+  },
+  "challengeAgreement": {
+    "title": "필수 안내사항 동의",
+    "plzRead": "아래 필수 안내사항을 모두 확인해 주세요.",
+    "startAfterAgreeing": "동의 후 시작",
+    "checkedAgree": "네, 모두 확인했습니다."
+  },
+  "error": {
+    "locationRequiredTitle": "위치 권한을 허용해 주세요.",
+    "locationRequiredMessage": "도전 과제 진행을 정확히 추적하기 위해 위치 정보가 필요합니다.",
+    "somethingWentWrong": "문제가 발생했습니다. 다시 시도해 주세요!",
+    "paymentFailed": "결제에 실패했습니다. 다시 시도해 주세요!"
+  }
+}
